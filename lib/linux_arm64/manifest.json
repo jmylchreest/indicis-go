@@ -1,0 +1,8 @@
+{
+  "platform": "linux_arm64",
+  "version": "v0.1.0",
+  "engineRevision": "eac6a5fb09ac47076402575eaa6e9c531bfd28e1",
+  "sha256": "53c47b999c9bbb7c406b2a35b68fd005d0fe42f8437b67dea96eecefda568c38",
+  "rust": "1.97.1",
+  "zig": "0.17.1"
+}

@@ -1,0 +1,8 @@
+{
+  "platform": "windows_amd64",
+  "version": "v0.3.0",
+  "engineRevision": "b5e69a5f50598b620c0f85c568cdcafa38bcdb12",
+  "sha256": "973d361ab8732fd1d8c446b20c9b74200ccf92d019aa4ed1360168d36da94a62",
+  "rust": "1.97.1",
+  "zig": "0.17.1"
+}

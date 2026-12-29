@@ -1,8 +1,8 @@
 {
   "platform": "windows_amd64",
-  "version": "v0.3.0-rc.5",
-  "engineRevision": "03fe1a7f96a13de473dd45fe47512ff63abc444f",
-  "sha256": "c8c808f542d100813d4955948fd8231ba56f25d7245a73a0a4346dd5c5f316c5",
+  "version": "v0.3.0-rc.6",
+  "engineRevision": "b3458257d8db87ad49c5d3bbc6310ec172e2d3e8",
+  "sha256": "d06c5e38811615bde9639920391b4706eaf24c6a1e18faaf54cab0b1e40f8b25",
   "rust": "1.97.1",
   "zig": "0.17.1"
 }

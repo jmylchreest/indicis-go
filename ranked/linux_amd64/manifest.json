@@ -1,8 +1,8 @@
 {
   "platform": "linux_amd64",
-  "version": "v0.3.2",
-  "engineRevision": "676cdf89a3435929f6bcd219e94b9c7efd374fe7",
-  "sha256": "5fd0e9267cb9189b3fe21c8ae2b64545a30c19fd5a90bc6b2cf46e1d3abcf50d",
+  "version": "v0.3.3",
+  "engineRevision": "df9961edacc01f8129487ed0edadb30a4b06f9e8",
+  "sha256": "76947e2e298456cfbda83a550166df8c8bd2ce55b912cac82dee8f42b6a0c91f",
   "rust": "1.97.1",
   "zig": "0.17.1"
 }

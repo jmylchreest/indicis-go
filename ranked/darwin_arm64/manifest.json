@@ -1,8 +1,8 @@
 {
   "platform": "darwin_arm64",
-  "version": "v0.3.2",
-  "engineRevision": "676cdf89a3435929f6bcd219e94b9c7efd374fe7",
-  "sha256": "c3446d8d3b320d183357dc2643f61bd6504f9bc182ff190a740bacc5ce9dfc8f",
+  "version": "v0.3.3",
+  "engineRevision": "df9961edacc01f8129487ed0edadb30a4b06f9e8",
+  "sha256": "a15d3f747ace2660eec2c95de141fda05e2410270fab83379c9954e8ff04eb77",
   "rust": "1.97.1",
   "zig": "0.17.1"
 }
